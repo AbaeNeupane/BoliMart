@@ -8,7 +8,7 @@ const USER_SECTIONS = [
     items: [
       { label: "Home", href: "/" },
       { label: "Dashboard", href: "/dashboard" },
-      { label: "Profile", href: "/profile" },
+      { label: "Edit Profile", href: "/profile" },
     ],
   },
   {
